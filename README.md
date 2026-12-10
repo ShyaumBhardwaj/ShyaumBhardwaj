@@ -24,7 +24,7 @@
   <a href="https://github.com/ShyaumBhardwaj/paligemma_action_prediction"><img src="assets/card-paligemma.svg" width="49%" alt="Will they cross? Zero-shot vision-language models for pedestrian crossing prediction"></a>
 </p>
 <p align="center">
-  <img src="assets/card-finance.svg" width="49%" alt="Finance Copilot: a budget assistant over spending data, with rules plus LLM categorization and a cost-tracking LLM gateway (repository coming soon)">
+  <a href="https://github.com/ShyaumBhardwaj/personal-finance-copilot"><img src="assets/card-finance.svg" width="49%" alt="Finance Copilot: a budget assistant over spending data, with rules plus LLM categorization and a cost-tracking LLM gateway"></a>
   <a href="https://github.com/ShyaumBhardwaj/Portfolio"><img src="assets/card-devos.svg" width="49%" alt="DevOS: an OS-style portfolio in the browser"></a>
 </p>
 
@@ -70,7 +70,7 @@
 ## `$ ps aux | grep building`
 
 ```text
-▶ finance-copilot   preparing the public release
+▶ finance-copilot   real-model evals for the categorization pipeline
 ▶ recall-mcp        retrieval evals: chunking and embedding comparisons
 ```
 
